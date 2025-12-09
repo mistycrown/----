@@ -1,0 +1,5 @@
+{
+  "name": "取件助手 (Pickup Assistant)",
+  "description": "An AI-powered SMS parser for organizing package pickup codes. Paste SMS, get codes, and track pickups.",
+  "requestFramePermissions": []
+}
